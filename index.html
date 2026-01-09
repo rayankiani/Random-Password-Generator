@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Secure Password Generator</h1>
+
+        <div class="password-display">
+            <input type="text" id="password" readonly aria-label="Generated password">
+        </div>
+
+        <div class="options">
+            <div class="option-group">
+                <label for="length">Password Length: <span id="length-value">12</span></label>
+                <input type="range" id="length" min="8" max="32" value="12" aria-describedby="length-value">
+            </div>
+
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="uppercase" checked>
+                    <label for="uppercase">Uppercase</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="lowercase" checked>
+                    <label for="lowercase">Lowercase</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="numbers" checked>
+                    <label for="numbers">Numbers</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="symbols">
+                    <label for="symbols">Symbols</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="strength-meter">
+            <div id="strength-bar"></div>
+            <div id="strength-text">Medium</div>
+        </div>
+
+        <div class="buttons">
+            <button id="generate-btn" aria-label="Generate new password">Generate Password</button>
+            <button id="copy-btn" aria-label="Copy password to clipboard">Copy</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
